@@ -33,6 +33,7 @@
 | **Erik Reppel** | | | [@erikreppel](https://github.com/erikreppel) |
 | **Philippe d'Argent** | Coinbase | pdargent@icloud.com | [@phdargen](https://github.com/phdargen) |
 | **Jay Mock** | PayPal | | |
+| **Adithya Dinesh** | StarkWare | | [@RealAdii](https://github.com/RealAdii) |
 
 ## Abstract
 
